@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Ariana Ortega Reyes</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color:white;
+        }
+
+        header{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        .container{
+            max-width:700px;
+        }
+
+        h1{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        p{
+            font-size:20px;
+            line-height:1.6;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 35px;
+            background:white;
+            color:#2575fc;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#000;
+            color:white;
+        }
+
+        section{
+            padding:80px 20px;
+            background:white;
+            color:#333;
+            text-align:center;
+        }
+
+        .cards{
+            display:flex;
+            gap:20px;
+            justify-content:center;
+            flex-wrap:wrap;
+            margin-top:40px;
+        }
+
+        .card{
+            background:#f4f4f4;
+            padding:30px;
+            width:250px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#111;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Ariana Ortega Reyes</h1>
+
+            <p>
+                Bienvenido a mi Landing Page personal. 
+                Aquí podrás conocer más sobre mí, mis proyectos 
+                y mis habilidades.
+            </p>
+
+            <a href="#" class="btn">Conóceme</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Sobre Mí</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Estudiante</h3>
+                <p>
+                    Apasionada por la tecnología, programación y diseño web.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Creativa</h3>
+                <p>
+                    Me gusta crear proyectos modernos e interactivos.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Aprendizaje</h3>
+                <p>
+                    Siempre buscando aprender nuevas herramientas y habilidades.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Ariana Ortega Reyes - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
